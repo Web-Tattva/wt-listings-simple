@@ -1,5 +1,74 @@
 [
-  { "name": "Asha Patil", "role": "Founder", "bio": "Started the business in 2015 and still leads every new project.", "sample": true },
-  { "name": "Rahul Deshmukh", "role": "Operations lead", "bio": "Makes sure every visit happens on time and to standard.", "sample": true },
-  { "name": "Neha Kulkarni", "role": "Customer care", "bio": "Your first point of contact for bookings and questions.", "sample": true }
+  {
+    "slug": "vikram-patil",
+    "name": "Vikram Patil",
+    "role": "Senior SUV & EV Specialist",
+    "bio": "9 years in pre-owned automotive evaluation across West Pune. Specialises in compact SUVs, EVs, and corporate-lease vehicles.",
+    "areas": ["baner", "wakad"],
+    "specialties": ["Compact SUVs", "Electric Vehicles", "Corporate Lease"],
+    "licenseId": "CERT-MH12-0418",
+    "phone": "+91 98220 41101",
+    "whatsapp": "919822041101",
+    "photo": {
+      "src": "/images/agent-1.webp",
+      "alt": "Sahyadri Motors consultation desk at Baner hub",
+      "width": 800,
+      "height": 600
+    },
+    "sample": true
+  },
+  {
+    "slug": "meera-kulkarni",
+    "name": "Meera Kulkarni",
+    "role": "Hatchback & First-Buyer Advisor",
+    "bio": "Helps first-time car buyers and families shortlist reliable automatic hatchbacks and CNG commuters within budget.",
+    "areas": ["kothrud", "wakad"],
+    "specialties": ["Automatic Hatchbacks", "CNG Vehicles", "First-Time Buyers"],
+    "licenseId": "CERT-MH12-0529",
+    "phone": "+91 98220 41102",
+    "whatsapp": "919822041102",
+    "photo": {
+      "src": "/images/agent-2.webp",
+      "alt": "Vehicle diagnostic bay at Sahyadri Motors",
+      "width": 800,
+      "height": 600
+    },
+    "sample": true
+  },
+  {
+    "slug": "siddharth-nair",
+    "name": "Siddharth Nair",
+    "role": "Executive Sedan & Finance Lead",
+    "bio": "Coordinates bank financing, insurance transfers, and low-mileage sedan deliveries across East Pune.",
+    "areas": ["viman-nagar", "hadapsar"],
+    "specialties": ["Executive Sedans", "Used Car Loans", "Exchange Valuation"],
+    "licenseId": "CERT-MH12-0612",
+    "phone": "+91 98220 41103",
+    "whatsapp": "919822041103",
+    "photo": {
+      "src": "/images/agent-3.webp",
+      "alt": "Pre-owned inventory lined up at showroom forecourt",
+      "width": 800,
+      "height": 600
+    },
+    "sample": true
+  },
+  {
+    "slug": "prasad-shinde",
+    "name": "Prasad Shinde",
+    "role": "Chief Inspection & RTO Lead",
+    "bio": "Leads the 200-point mechanical inspection bay at Pimpri-Chinchwad and oversees MH-12/MH-14 RTO documentation.",
+    "areas": ["pimpri-chinchwad", "hadapsar"],
+    "specialties": ["200-Point Inspection", "MPVs & Diesel SUVs", "RTO & NOC"],
+    "licenseId": "CERT-MH14-0194",
+    "phone": "+91 98220 41104",
+    "whatsapp": "919822041104",
+    "photo": {
+      "src": "/images/agent-4.webp",
+      "alt": "Modern car dashboard and inspection display",
+      "width": 800,
+      "height": 600
+    },
+    "sample": true
+  }
 ]

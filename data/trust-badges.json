@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "shield-check",
+    "title": "200-Point Inspected",
+    "text": "Every car passes engine compression, chassis, paint-depth, and OBD scan checks before listing."
+  },
+  {
+    "icon": "award",
+    "title": "1-Year Engine & Gearbox Warranty",
+    "text": "Comprehensive powertrain coverage included on all certified vehicles with zero hidden deductibles."
+  },
+  {
+    "icon": "badge-check",
+    "title": "Zero-Hassle RC Transfer",
+    "text": "Dedicated RTO desk handles MH-12 and MH-14 ownership transfer, NOC, and hypothecation removal."
+  },
+  {
+    "icon": "car",
+    "title": "Fixed Transparent Pricing",
+    "text": "No surprise handling fees or inflated add-ons. Full service history and odometer report upfront."
+  }
+]

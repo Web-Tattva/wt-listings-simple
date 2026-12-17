@@ -1,0 +1,374 @@
+[
+  {
+    "slug": "2022-compact-suv-petrol-at-baner",
+    "title": "2022 Compact SUV SX(O) 1.5 Petrol Automatic",
+    "summary": "Single-owner pearl white compact SUV with sunroof, 6 airbags, and full authorised service record.",
+    "description": "Well-maintained 2022 pearl white compact SUV driven 24,800 km in West Pune. Original factory paint verified by digital thickness gauge across all panels, zero insurance claims, and valid comprehensive insurance until November. Includes 1-year engine and gearbox warranty.",
+    "type": "vehicle",
+    "purpose": "Petrol",
+    "category": "SUV",
+    "status": "featured",
+    "price": 1285000,
+    "priceLabel": "₹12.85 Lakh",
+    "areaSlug": "baner",
+    "address": "Plot 14, Baner-Pashan Link Rd, Baner, Pune 411045",
+    "geo": { "lat": 18.5592, "lng": 73.7865 },
+    "agentSlug": "vikram-patil",
+    "images": [
+      { "src": "/images/car-suv-white.webp", "alt": "Pearl white 2022 compact SUV three-quarter front view", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-1.webp", "alt": "Clean charcoal leather dashboard and touchscreen infotainment", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-2.webp", "alt": "Spacious rear passenger seats with AC vents", "width": 1000, "height": 750 }
+    ],
+    "specs": [
+      { "label": "Year", "value": "2022" },
+      { "label": "Kilometres", "value": "24,800 km" },
+      { "label": "Fuel", "value": "Petrol" },
+      { "label": "Transmission", "value": "IVT Automatic" },
+      { "label": "Ownership", "value": "1st Owner" },
+      { "label": "RTO", "value": "MH-12 Pune" },
+      { "label": "Insurance", "value": "Comprehensive (Nov)" },
+      { "label": "Warranty", "value": "1 Year Powertrain" }
+    ],
+    "highlights": [
+      "Original factory paint on all 11 body panels",
+      "Ventilated front seats & panoramic sunroof",
+      "Wireless Apple CarPlay / Android Auto",
+      "All 4 tyres at 80% tread life (2024 batch)"
+    ],
+    "emiEligible": true
+  },
+  {
+    "slug": "2021-midsize-suv-diesel-viman-nagar",
+    "title": "2021 Mid-Size SUV XZ+ 2.0 Diesel Manual",
+    "summary": "Dark metallic grey highway cruiser with 41,200 km, new Michelin tyres, and complete service log.",
+    "description": "Torque-rich 2.0-litre diesel mid-size SUV ideal for Mumbai-Pune Expressway commutes and family road trips. Serviced exclusively at authorised workshops with documented timing and fluid checks. Clutch, suspension, and battery tested at 95%+ health.",
+    "type": "vehicle",
+    "purpose": "Diesel",
+    "category": "SUV",
+    "status": "featured",
+    "price": 1540000,
+    "priceLabel": "₹15.40 Lakh",
+    "areaSlug": "viman-nagar",
+    "address": "Datta Mandir Chowk, Viman Nagar, Pune 411014",
+    "geo": { "lat": 18.5681, "lng": 73.914 },
+    "agentSlug": "siddharth-nair",
+    "images": [
+      { "src": "/images/car-suv-grey.webp", "alt": "Dark grey 2021 mid-size SUV parked in daylight", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-2.webp", "alt": "Two-tone beige and black rear cabin", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-1.webp", "alt": "Driver cockpit and digital display", "width": 1000, "height": 750 }
+    ],
+    "specs": [
+      { "label": "Year", "value": "2021" },
+      { "label": "Kilometres", "value": "41,200 km" },
+      { "label": "Fuel", "value": "Diesel" },
+      { "label": "Transmission", "value": "6-Speed Manual" },
+      { "label": "Ownership", "value": "1st Owner" },
+      { "label": "RTO", "value": "MH-12 Pune" },
+      { "label": "Insurance", "value": "Zero-Dep Valid" },
+      { "label": "Warranty", "value": "1 Year Powertrain" }
+    ],
+    "highlights": [
+      "Fresh 40,000 km major service completed",
+      "6 airbags, ESP, hill-hold & rear camera",
+      "Spare key and owner manual available",
+      "Clean non-hypothecated RC ready for transfer"
+    ],
+    "emiEligible": true
+  },
+  {
+    "slug": "2023-electric-compact-suv-baner",
+    "title": "2023 Electric SUV Max LR (453 km Range)",
+    "summary": "Teal electric SUV with 14,500 km, 7.2 kW home wallbox charger included, and battery warranty.",
+    "description": "Near-new 2023 long-range electric compact SUV in metallic teal. Delivers real-world 320–340 km city range at under ₹1.20/km running cost. Comes with factory 8-year/1.6 lakh km battery warranty transferable to the second owner and a portable 15A + 7.2 kW charger.",
+    "type": "vehicle",
+    "purpose": "Electric",
+    "category": "EV",
+    "status": "new",
+    "price": 1390000,
+    "priceLabel": "₹13.90 Lakh",
+    "areaSlug": "baner",
+    "address": "Plot 14, Baner-Pashan Link Rd, Baner, Pune 411045",
+    "geo": { "lat": 18.5605, "lng": 73.7885 },
+    "agentSlug": "vikram-patil",
+    "images": [
+      { "src": "/images/car-ev-teal.webp", "alt": "Metallic teal 2023 electric SUV at charging bay", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-1.webp", "alt": "Modern EV cabin with navigation screen", "width": 1000, "height": 750 }
+    ],
+    "specs": [
+      { "label": "Year", "value": "2023" },
+      { "label": "Kilometres", "value": "14,500 km" },
+      { "label": "Fuel", "value": "Electric" },
+      { "label": "Transmission", "value": "Single-Speed Auto" },
+      { "label": "Ownership", "value": "1st Owner" },
+      { "label": "RTO", "value": "MH-12 Pune" },
+      { "label": "Battery SOH", "value": "98% Certified" },
+      { "label": "Warranty", "value": "Factory Battery (2031)" }
+    ],
+    "highlights": [
+      "98% battery State of Health verified via OEM scan",
+      "Includes 7.2 kW AC wallbox & 15A portable cable",
+      "Multi-mode regenerative braking & cruise control",
+      "Zero road-tax transfer fee benefits in MH"
+    ],
+    "emiEligible": true
+  },
+  {
+    "slug": "2020-executive-sedan-petrol-cvt-viman-nagar",
+    "title": "2020 Executive Sedan ZX 1.5 i-VTEC CVT",
+    "summary": "Silver corporate-maintained sedan with 36,900 km, paddle shifters, and beige leatherette.",
+    "description": "Refined silver executive sedan with silky CVT automatic gearbox and 1.5-litre naturally aspirated petrol engine. Ideal for daily city-highway mix with 15+ km/l real-world efficiency. All periodic services logged at Pune main dealer.",
+    "type": "vehicle",
+    "purpose": "Petrol",
+    "category": "Sedan",
+    "status": "featured",
+    "price": 975000,
+    "priceLabel": "₹9.75 Lakh",
+    "areaSlug": "viman-nagar",
+    "address": "Datta Mandir Chowk, Viman Nagar, Pune 411014",
+    "geo": { "lat": 18.5665, "lng": 73.9122 },
+    "agentSlug": "siddharth-nair",
+    "images": [
+      { "src": "/images/car-sedan-silver.webp", "alt": "Silver 2020 executive sedan parked on urban avenue", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-2.webp", "alt": "Plush beige rear seating with armrest", "width": 1000, "height": 750 }
+    ],
+    "specs": [
+      { "label": "Year", "value": "2020" },
+      { "label": "Kilometres", "value": "36,900 km" },
+      { "label": "Fuel", "value": "Petrol" },
+      { "label": "Transmission", "value": "CVT Automatic" },
+      { "label": "Ownership", "value": "1st Owner" },
+      { "label": "RTO", "value": "MH-12 Pune" },
+      { "label": "Insurance", "value": "Comprehensive" },
+      { "label": "Warranty", "value": "1 Year Powertrain" }
+    ],
+    "highlights": [
+      "Paddle shifters, LED headlamps & lane-watch camera",
+      "506-litre boot with untouched spare wheel",
+      "Zero suspension rattles or underbody scrapes",
+      "NOC / instant RC transfer included"
+    ],
+    "emiEligible": true
+  },
+  {
+    "slug": "2021-compact-hatchback-red-kothrud",
+    "title": "2021 Sporty Hatchback ZXi+ 1.2 Petrol AMT",
+    "summary": "Cherry red city hatchback with 22,400 km, push-button start, and diamond-cut alloys.",
+    "description": "Nimble cherry red hatchback with easy AMT automatic transmission, perfect for Kothrud and Deccan traffic. Single doctor-owned vehicle with low mileage, spotless interiors, and recently replaced battery.",
+    "type": "vehicle",
+    "purpose": "Petrol",
+    "category": "Hatchback",
+    "status": "new",
+    "price": 665000,
+    "priceLabel": "₹6.65 Lakh",
+    "areaSlug": "kothrud",
+    "address": "Paud Road, Opposite Metro Pillar 48, Kothrud, Pune 411038",
+    "geo": { "lat": 18.5076, "lng": 73.8079 },
+    "agentSlug": "meera-kulkarni",
+    "images": [
+      { "src": "/images/car-hatch-red.webp", "alt": "Cherry red 2021 hatchback parked on city street", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-1.webp", "alt": "Dashboard with touchscreen and steering controls", "width": 1000, "height": 750 }
+    ],
+    "specs": [
+      { "label": "Year", "value": "2021" },
+      { "label": "Kilometres", "value": "22,400 km" },
+      { "label": "Fuel", "value": "Petrol" },
+      { "label": "Transmission", "value": "AMT Automatic" },
+      { "label": "Ownership", "value": "1st Owner" },
+      { "label": "RTO", "value": "MH-12 Pune" },
+      { "label": "Insurance", "value": "Valid till Feb" },
+      { "label": "Warranty", "value": "1 Year Powertrain" }
+    ],
+    "highlights": [
+      "19+ km/l ARAI efficiency with idle start-stop",
+      "Auto climate control, cruise control & rear wiper",
+      "Amaron battery replaced 3 months ago (under warranty)",
+      "Ideal first automatic car for city parking"
+    ],
+    "emiEligible": true
+  },
+  {
+    "slug": "2019-turbo-sedan-navy-blue-wakad",
+    "title": "2019 Turbo Sedan Highline Plus 1.0 TSI AT",
+    "summary": "Deep navy blue German-engineered sedan with 46,000 km and 6-speed torque converter.",
+    "description": "Solid-build navy blue sedan offering crisp steering feedback and planted highway stability. Maintained at specialist workshop with documented DSG/TC oil service and brake pad replacement at 42,000 km.",
+    "type": "vehicle",
+    "purpose": "Petrol",
+    "category": "Sedan",
+    "status": "available",
+    "price": 790000,
+    "priceLabel": "₹7.90 Lakh",
+    "areaSlug": "wakad",
+    "address": "Survey 82, Mumbai-Bangalore Hwy, Wakad, Pune 411057",
+    "geo": { "lat": 18.5985, "lng": 73.7609 },
+    "agentSlug": "vikram-patil",
+    "images": [
+      { "src": "/images/car-sedan-blue.webp", "alt": "Deep navy blue 2019 sedan parked in daylight", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-1.webp", "alt": "Clean dark dashboard and steering wheel", "width": 1000, "height": 750 }
+    ],
+    "specs": [
+      { "label": "Year", "value": "2019" },
+      { "label": "Kilometres", "value": "46,000 km" },
+      { "label": "Fuel", "value": "Petrol" },
+      { "label": "Transmission", "value": "6-Speed Auto" },
+      { "label": "Ownership", "value": "1st Owner" },
+      { "label": "RTO", "value": "MH-14 PCMC" },
+      { "label": "Insurance", "value": "Comprehensive" },
+      { "label": "Warranty", "value": "6 Months Engine" }
+    ],
+    "highlights": [
+      "5-star structural safety & solid door thud",
+      "Front & rear parking sensors + rain-sensing wipers",
+      "New front brake pads and rotors at 42,000 km",
+      "Both remote keys available"
+    ],
+    "emiEligible": true
+  },
+  {
+    "slug": "2020-premium-hatchback-white-wakad",
+    "title": "2020 Premium Hatchback XZ 1.2 Petrol",
+    "summary": "Pearl white spacious hatchback with 31,500 km, Harman audio, and 5-star NCAP rating.",
+    "description": "Clean pearl white hatchback with wide-opening 90-degree doors and generous rear legroom. Driven mostly between Wakad and Hinjewadi IT Park. Freshly detailed and mechanically certified.",
+    "type": "vehicle",
+    "purpose": "Petrol",
+    "category": "Hatchback",
+    "status": "available",
+    "price": 595000,
+    "priceLabel": "₹5.95 Lakh",
+    "areaSlug": "wakad",
+    "address": "Survey 82, Mumbai-Bangalore Hwy, Wakad, Pune 411057",
+    "geo": { "lat": 18.5994, "lng": 73.762 },
+    "agentSlug": "meera-kulkarni",
+    "images": [
+      { "src": "/images/car-hatch-white.webp", "alt": "Pearl white 2020 hatchback parked outside cafe", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-1.webp", "alt": "Hatchback dashboard and infotainment", "width": 1000, "height": 750 }
+    ],
+    "specs": [
+      { "label": "Year", "value": "2020" },
+      { "label": "Kilometres", "value": "31,500 km" },
+      { "label": "Fuel", "value": "Petrol" },
+      { "label": "Transmission", "value": "5-Speed Manual" },
+      { "label": "Ownership", "value": "1st Owner" },
+      { "label": "RTO", "value": "MH-14 PCMC" },
+      { "label": "Insurance", "value": "Third-Party + OD" },
+      { "label": "Warranty", "value": "1 Year Powertrain" }
+    ],
+    "highlights": [
+      "5-star Global NCAP adult safety rating",
+      "90-degree opening doors for easy senior ingress",
+      "Cooled glovebox & ambient cabin lighting",
+      "Low maintenance cost & ready MH-14 papers"
+    ],
+    "emiEligible": true
+  },
+  {
+    "slug": "2021-family-mpv-bronze-hadapsar",
+    "title": "2021 7-Seater Family MPV ZXi+ Smart Hybrid",
+    "summary": "Metallic bronze 7-seater MPV with 44,800 km, dual AC vents, and captain-comfort middle row.",
+    "description": "Versatile 7-seater family MPV in metallic bronze with smart-hybrid assist for smooth city pickup. Serviced every 10,000 km with clean non-commercial private MH-12 registration.",
+    "type": "vehicle",
+    "purpose": "Petrol",
+    "category": "MPV",
+    "status": "featured",
+    "price": 945000,
+    "priceLabel": "₹9.45 Lakh",
+    "areaSlug": "hadapsar",
+    "address": "Solapur Highway, Near Magarpatta Gate, Hadapsar, Pune 411028",
+    "geo": { "lat": 18.5091, "lng": 73.9261 },
+    "agentSlug": "siddharth-nair",
+    "images": [
+      { "src": "/images/car-mpv-bronze.webp", "alt": "Metallic bronze 7-seater MPV parked on driveway", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-2.webp", "alt": "Spacious 3-row family seating with rear AC", "width": 1000, "height": 750 }
+    ],
+    "specs": [
+      { "label": "Year", "value": "2021" },
+      { "label": "Kilometres", "value": "44,800 km" },
+      { "label": "Fuel", "value": "Petrol Hybrid" },
+      { "label": "Transmission", "value": "5-Speed Manual" },
+      { "label": "Ownership", "value": "1st Owner (Private)" },
+      { "label": "RTO", "value": "MH-12 Pune" },
+      { "label": "Insurance", "value": "Comprehensive" },
+      { "label": "Warranty", "value": "1 Year Powertrain" }
+    ],
+    "highlights": [
+      "Private white-plate vehicle (never used as taxi)",
+      "Roof-mounted rear AC vents for 2nd & 3rd rows",
+      "50:50 split folding third row for luggage",
+      "45,000 km service & wheel alignment done"
+    ],
+    "emiEligible": true
+  },
+  {
+    "slug": "2022-cng-hatchback-kothrud",
+    "title": "2022 Factory-CNG Hatchback VXi 1.2",
+    "summary": "Ultra-low running cost factory-fitted CNG hatchback with 19,800 km and RC-endorsed kit.",
+    "description": "Pearl white 2022 factory-fitted CNG hatchback offering 28+ km/kg real-world mileage. Hydro-test and CNG compliance valid, single-owner MH-12 registration, ideal for high daily mileage commuters.",
+    "type": "vehicle",
+    "purpose": "CNG",
+    "category": "Hatchback",
+    "status": "new",
+    "price": 625000,
+    "priceLabel": "₹6.25 Lakh",
+    "areaSlug": "kothrud",
+    "address": "Paud Road, Opposite Metro Pillar 48, Kothrud, Pune 411038",
+    "geo": { "lat": 18.5082, "lng": 73.8065 },
+    "agentSlug": "meera-kulkarni",
+    "images": [
+      { "src": "/images/car-hatch-white.webp", "alt": "White 2022 factory-CNG hatchback", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-1.webp", "alt": "Clean factory-CNG dashboard and gauge cluster", "width": 1000, "height": 750 }
+    ],
+    "specs": [
+      { "label": "Year", "value": "2022" },
+      { "label": "Kilometres", "value": "19,800 km" },
+      { "label": "Fuel", "value": "Petrol + CNG" },
+      { "label": "Transmission", "value": "5-Speed Manual" },
+      { "label": "Ownership", "value": "1st Owner" },
+      { "label": "RTO", "value": "MH-12 Pune" },
+      { "label": "CNG Endorsed", "value": "Factory RC" },
+      { "label": "Warranty", "value": "1 Year Powertrain" }
+    ],
+    "highlights": [
+      "OEM factory-fitted CNG with dual-ECU tuning",
+      "Running cost under ₹3.20/km in city traffic",
+      "Hydro-test & leak-check certified at our bay",
+      "Zero accident history with original windshields"
+    ],
+    "emiEligible": true
+  },
+  {
+    "slug": "2018-diesel-suv-pimpri-chinchwad",
+    "title": "2018 Compact Diesel SUV SX 1.6 CRDi",
+    "summary": "Well-kept diesel SUV with 58,200 km, refreshed suspension, and clean MH-14 records.",
+    "description": "Punchy 1.6-litre diesel SUV inspected at our Pimpri-Chinchwad bay. Recently serviced with new front strut mounts, engine oil, and air/fuel filters. Priced sharply for immediate delivery.",
+    "type": "vehicle",
+    "purpose": "Diesel",
+    "category": "SUV",
+    "status": "sold",
+    "price": 740000,
+    "priceLabel": "₹7.40 Lakh",
+    "areaSlug": "pimpri-chinchwad",
+    "address": "Chinchwad Station Road, PCMC, Pune 411019",
+    "geo": { "lat": 18.6298, "lng": 73.7997 },
+    "agentSlug": "prasad-shinde",
+    "images": [
+      { "src": "/images/car-suv-grey.webp", "alt": "2018 compact diesel SUV", "width": 1000, "height": 750 },
+      { "src": "/images/car-interior-2.webp", "alt": "Clean SUV rear seating", "width": 1000, "height": 750 }
+    ],
+    "specs": [
+      { "label": "Year", "value": "2018" },
+      { "label": "Kilometres", "value": "58,200 km" },
+      { "label": "Fuel", "value": "Diesel" },
+      { "label": "Transmission", "value": "6-Speed Manual" },
+      { "label": "Ownership", "value": "2nd Owner" },
+      { "label": "RTO", "value": "MH-14 PCMC" },
+      { "label": "Insurance", "value": "Valid" },
+      { "label": "Warranty", "value": "6 Months Engine" }
+    ],
+    "highlights": [
+      "128 PS 1.6 CRDi diesel with 6-speed gearbox",
+      "Projector headlamps & alloy wheels",
+      "200-point inspection sheet available",
+      "Sold — similar diesel SUVs arriving weekly"
+    ],
+    "emiEligible": true
+  }
+]

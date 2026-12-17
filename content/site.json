@@ -1,350 +1,487 @@
 {
-  "url": "https://example.com",
+  "url": "https://sahyadrimotors.example.com",
   "locale": "en-IN",
+  "currency": "INR",
+  "demoBadge": {
+    "enabled": true,
+    "label": "Demo template · Used car dealers (Pune)",
+    "href": "/about/"
+  },
   "business": {
-    "name": "Sample Business",
-    "legalName": "Sample Business Private Limited",
-    "tagline": "Reliable local service, done right.",
-    "description": "Sample Business is a trusted local service provider in Pune. We help families and businesses with friendly, on-time and fairly priced service.",
-    "category": "general",
-    "foundedYear": 2015,
-    "priceRange": "₹₹"
+    "name": "Sahyadri Pre-Owned Motors",
+    "legalName": "Sahyadri Pre-Owned Motors Pvt. Ltd.",
+    "category": "car-dealer",
+    "tagline": "200-point inspected used cars in Pune with fixed transparent pricing",
+    "description": "Certified pre-owned SUVs, sedans, hatchbacks, and EVs across six Pune hubs with verified service records, 1-year powertrain warranty, and instant MH-12 / MH-14 RTO transfer.",
+    "priceRange": "₹5 Lakh – ₹18 Lakh",
+    "foundedYear": 2017,
+    "registrationNumber": "MH12-DEALER-0842"
   },
   "contact": {
-    "phone": "+91 98765 43210",
-    "whatsapp": "919876543210",
-    "whatsappMessage": "Hi {name}, I found you on your website and would like to know more.",
-    "email": "hello@example.com",
+    "phone": "+91 20 6789 4400",
+    "whatsapp": "919822041100",
+    "email": "hello@sahyadrimotors.example.com",
     "address": {
-      "street": "Office 101, Sample Plaza, FC Road",
-      "locality": "Shivajinagar",
+      "street": "Plot 14, Near Pancard Club Road",
+      "locality": "Baner",
       "city": "Pune",
       "region": "Maharashtra",
-      "postalCode": "411005",
+      "postalCode": "411045",
       "country": "India",
       "countryCode": "IN"
     },
     "geo": {
-      "lat": 18.5308,
-      "lng": 73.8475
+      "lat": 18.559,
+      "lng": 73.7868
     },
     "hours": [
-      { "days": ["Mo", "Tu", "We", "Th", "Fr"], "opens": "09:30", "closes": "19:00" },
-      { "days": ["Sa"], "opens": "10:00", "closes": "16:00" }
+      { "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa"], "opens": "09:30", "closes": "20:00" },
+      { "days": ["Su"], "opens": "10:30", "closes": "18:30" }
     ],
-    "hoursNote": "Closed on Sundays and public holidays."
-  },
-  "social": [
-    { "platform": "facebook", "url": "https://www.facebook.com/", "label": "Facebook" },
-    { "platform": "instagram", "url": "https://www.instagram.com/", "label": "Instagram" },
-    { "platform": "youtube", "url": "https://www.youtube.com/", "label": "YouTube" },
-    { "platform": "linkedin", "url": "https://www.linkedin.com/", "label": "LinkedIn" }
-  ],
-  "youtube": {
-    "channelUrl": "https://www.youtube.com/",
-    "featuredVideoId": "aqz-KE-bpKQ",
-    "featuredVideoTitle": "A short look at how we work"
+    "hoursDisplay": "Mon–Sat 09:30–20:00 · Sun 10:30–18:30",
+    "mapEmbedUrl": "",
+    "socials": {
+      "instagram": "https://instagram.com/sahyadrimotors.example",
+      "youtube": "https://youtube.com/@sahyadrimotors.example",
+      "facebook": "https://facebook.com/sahyadrimotors.example"
+    }
   },
   "nav": {
     "main": [
-      { "label": "Home", "href": "/" },
-      { "label": "About", "href": "/about" },
-      { "label": "Services", "href": "/services" },
-      { "label": "Gallery", "href": "/gallery" },
-      { "label": "FAQ", "href": "/faq" },
-      { "label": "Contact", "href": "/contact" }
+      { "label": "Inventory", "href": "/listings/" },
+      { "label": "Compare", "href": "/compare/" },
+      { "label": "Advisors", "href": "/agents/" },
+      { "label": "About", "href": "/about/" },
+      { "label": "Contact", "href": "/contact/" }
     ],
-    "cta": { "label": "Book a visit", "href": "/contact" }
+    "cta": { "label": "Browse Cars", "href": "/listings/" }
   },
   "footer": {
-    "about": "Friendly, reliable local service in Pune since 2015. Call or WhatsApp us any working day.",
     "columns": [
       {
-        "title": "Explore",
+        "title": "Explore Inventory",
         "links": [
-          { "label": "About us", "href": "/about" },
-          { "label": "Services", "href": "/services" },
-          { "label": "Gallery", "href": "/gallery" },
-          { "label": "FAQ", "href": "/faq" },
-          { "label": "Contact", "href": "/contact" }
+          { "label": "All Used Cars", "href": "/listings/" },
+          { "label": "SUVs in Pune", "href": "/listings/?category=SUV" },
+          { "label": "Automatic Cars", "href": "/listings/?q=Automatic" },
+          { "label": "Compare Shortlist", "href": "/compare/" }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          { "label": "Pune Hubs", "href": "/#section-areas" },
+          { "label": "Sales Advisors", "href": "/agents/" },
+          { "label": "About & Inspection", "href": "/about/" },
+          { "label": "Book a Test Drive", "href": "/contact/" }
         ]
       }
     ],
     "copyright": "© {year} {name}. All rights reserved."
   },
   "seo": {
-    "titleTemplate": "%s | Sample Business",
-    "defaultTitle": "Sample Business | Reliable local service in Pune",
-    "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit.",
-    "keywords": ["local service Pune", "Sample Business", "Pune"],
-    "noindex": true
+    "defaultTitle": "Sahyadri Pre-Owned Motors | Inspected Used Cars in Pune",
+    "titleTemplate": "%s | Sahyadri Pre-Owned Motors",
+    "description": "Browse 200-point inspected used cars in Pune across Baner, Wakad, Kothrud, Viman Nagar, Hadapsar, and PCMC. Transparent INR pricing, EMI calculator, and 1-year warranty.",
+    "keywords": [
+      "used cars in pune",
+      "certified pre owned cars pune",
+      "second hand suv pune",
+      "mh12 used cars",
+      "sahyadri pre-owned motors"
+    ]
   },
   "compliance": {
-    "cookieNotice": true,
+    "cookieNotice": false,
+    "jurisdiction": "Pune, Maharashtra, India",
+    "grievanceOfficer": {
+      "name": "Prasad Shinde",
+      "email": "grievance@sahyadrimotors.example.com"
+    },
     "legalPages": {
       "privacy": true,
-      "terms": true,
-      "refund": true,
-      "shipping": false
-    },
-    "legalLastUpdated": "2026-12-01",
-    "jurisdiction": "Pune, Maharashtra"
-  },
-  "features": {
-    "lite": false,
-    "smoothScroll": false,
-    "whatsappButton": true,
-    "mobileCallBar": true,
-    "themeToggle": true
-  },
-  "theme": {
-    "defaultMode": "light"
-  },
-  "demoBadge": {
-    "enabled": true,
-    "label": "Demo website by Web Tattva",
-    "href": "https://webtattva.com"
+      "terms": true
+    }
   },
   "forms": {
     "endpoint": ""
   },
+  "features": {
+    "themeToggle": true,
+    "whatsappButton": true,
+    "mobileCallBar": true,
+    "smoothScroll": false,
+    "lite": false
+  },
+  "theme": {
+    "colorPreset": "cobalt"
+  },
+  "blocks": {
+    "trustBadges": {
+      "eyebrow": "Why buy from us",
+      "title": "Verified history, fixed price, zero guesswork",
+      "subtitle": "Every car on our lot carries a written 200-point diagnostic sheet and a 1-year powertrain warranty."
+    },
+    "featuredListings": {
+      "eyebrow": "Freshly inspected stock",
+      "title": "Featured pre-owned cars in Pune",
+      "subtitle": "Filter by hub, body type, fuel, or budget — built to load fast on any phone."
+    },
+    "areas": {
+      "eyebrow": "Six Pune & PCMC hubs",
+      "title": "Test-drive near your neighbourhood",
+      "subtitle": "Inspect cars at our Baner, Wakad, Kothrud, Viman Nagar, Hadapsar, or PCMC yards."
+    },
+    "mapExplorer": {
+      "eyebrow": "Yard locator",
+      "title": "Browse stock by Pune hub",
+      "subtitle": "Tap a price pin to preview the car and its exact showroom location."
+    },
+    "stats": {
+      "eyebrow": "Track record",
+      "title": "Built for fast, honest car buying",
+      "subtitle": "Sample figures shown below until your dealership's live metrics are added."
+    },
+    "reviews": {
+      "eyebrow": "Buyer stories",
+      "title": "What Pune car buyers say",
+      "subtitle": "Sample testimonials — replace with verified Google reviews before going live."
+    },
+    "agents": {
+      "eyebrow": "Dedicated advisors",
+      "title": "Talk directly to a yard specialist",
+      "subtitle": "No call-centre scripts. Reach the advisor who physically inspected the vehicle."
+    },
+    "faq": {
+      "eyebrow": "Common questions",
+      "title": "Inspection, RTO transfer & finance FAQs"
+    },
+    "cta": {
+      "eyebrow": "Ready to test-drive?",
+      "title": "Book a 30-minute yard visit or exchange valuation",
+      "subtitle": "Bring your current car for a free 25-minute evaluation or shortlist up to 3 cars to compare.",
+      "primary": { "label": "Book Test Drive", "href": "/contact/" },
+      "secondary": { "label": "Browse Inventory", "href": "/listings/" }
+    }
+  },
   "pages": {
     "home": {
       "seo": {
-        "title": "Reliable local service in Pune",
-        "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit."
+        "title": "Sahyadri Pre-Owned Motors | Inspected Used Cars in Pune",
+        "description": "200-point inspected used cars in Pune with fixed INR pricing, instant EMI calculator, and MH-12 / MH-14 RC transfer."
       },
+      "sections": [
+        "hero",
+        "trustBadges",
+        "featuredListings",
+        "areas",
+        "stats",
+        "reviews",
+        "agents",
+        "faq",
+        "cta"
+      ],
       "hero": {
-        "eyebrow": "Serving Pune since 2015",
-        "title": "Reliable local service, done right the first time",
-        "subtitle": "Friendly experts, honest prices and on-time visits. Tell us what you need and we will take it from there.",
-        "primaryCta": { "label": "Book a visit", "href": "/contact" },
-        "secondaryCta": { "label": "Our services", "href": "/services" },
-        "highlights": ["Same-week appointments", "Transparent pricing", "Trained, verified staff"],
+        "eyebrow": "Pune & PCMC · 200-Point Inspected",
+        "title": "Find a verified used car in Pune without the guesswork",
+        "subtitle": "Fixed INR prices, verified service records, 1-year powertrain warranty, and instant EMI estimates across 6 neighbourhood hubs.",
         "image": {
-          "src": "/images/placeholder-hero.webp",
-          "alt": "Illustration of our team at work",
-          "width": 1200,
-          "height": 900
-        }
-      },
-      "services": {
-        "eyebrow": "What we do",
-        "title": "Services built around you",
-        "subtitle": "Pick a service to see what is included, or message us for something custom."
-      },
-      "stats": {
-        "title": "Trusted by our neighbours"
-      },
-      "testimonials": {
-        "eyebrow": "Reviews",
-        "title": "What our customers say"
-      },
-      "video": {
-        "eyebrow": "Watch",
-        "title": "See how we work",
-        "subtitle": "A two-minute look behind the scenes."
-      },
-      "faq": {
-        "eyebrow": "FAQ",
-        "title": "Questions, answered"
-      },
-      "cta": {
-        "title": "Ready when you are",
-        "subtitle": "Call, WhatsApp or send a message. We usually reply within an hour on working days.",
-        "primary": { "label": "Contact us", "href": "/contact" },
-        "secondary": { "label": "View services", "href": "/services" }
+          "src": "/images/hero-showroom.webp",
+          "alt": "Sahyadri Pre-Owned Motors showroom and inspected cars lined up in daylight",
+          "width": 1000,
+          "height": 563
+        },
+        "primaryCta": { "label": "Browse All Cars", "href": "/listings/" },
+        "secondaryCta": { "label": "Compare Shortlist", "href": "/compare/" }
       }
+    },
+    "listings": {
+      "seo": {
+        "title": "Used Cars Inventory in Pune",
+        "description": "Filter pre-owned SUVs, sedans, hatchbacks, and EVs in Pune by hub, fuel, budget, and saved shortlist."
+      },
+      "header": {
+        "title": "Used Cars Inventory",
+        "subtitle": "Instant URL-synced filters across Pune & PCMC. Switch between grid, list, and pin map views."
+      },
+      "sections": ["listingsExplorer", "cta"]
+    },
+    "listingDetail": {
+      "titleTemplate": "{title} ({price}) in {area}",
+      "descriptionTemplate": "{title} available at {area}, Pune for {price}. 200-point inspected with EMI calculator and RC transfer.",
+      "enquiryTitle": "Book a test drive or request inspection sheet",
+      "enquirySubtitle": "Our yard advisor will confirm slot availability and share the full OBD & paint-depth report."
+    },
+    "compare": {
+      "seo": {
+        "title": "Compare Cars Side by Side",
+        "description": "Compare up to 3 pre-owned vehicles side by side across price, mileage, fuel, transmission, and warranty."
+      },
+      "header": {
+        "title": "Compare Shortlisted Cars",
+        "subtitle": "Pick up to 3 vehicles from the inventory to compare specs, pricing, and warranty side by side."
+      },
+      "sections": ["compareBoard", "cta"]
+    },
+    "agents": {
+      "seo": {
+        "title": "Sales Advisors & Inspection Team",
+        "description": "Meet our Pune yard specialists for SUVs, hatchbacks, EVs, car finance, and RTO transfers."
+      },
+      "header": {
+        "title": "Yard Specialists & Advisors",
+        "subtitle": "Connect directly with the advisor assigned to your preferred Pune hub."
+      },
+      "sections": ["agentsDirectory", "trustBadges", "cta"]
     },
     "about": {
       "seo": {
-        "title": "About us",
-        "description": "Meet the team behind Sample Business and learn how we work."
+        "title": "About Sahyadri Pre-Owned Motors",
+        "description": "Learn how we inspect, refurbish, and certify pre-owned cars across six Pune & PCMC hubs."
       },
       "header": {
-        "title": "About Sample Business",
-        "subtitle": "A small, local team that cares about doing the job properly."
+        "title": "About Our Dealership",
+        "subtitle": "Clean documentation, transparent mechanical reports, and zero-pressure test drives since 2017."
       },
+      "sections": ["story", "values", "stats", "cta"],
       "story": {
-        "title": "Our story",
+        "eyebrow": "Our approach",
+        "title": "Built to take the friction out of buying a used car in Pune",
         "paragraphs": [
-          "We started in 2015 with one simple promise: turn up on time, explain things clearly and charge a fair price.",
-          "Today our team serves hundreds of homes and businesses across Pune, and most of our new customers come from word of mouth."
+          "Buying a pre-owned car in India often meant chasing unverified classifieds, guessing accident history, and waiting weeks for RTO paperwork. We started Sahyadri Pre-Owned Motors in 2017 to fix that with a simple, repeatable standard.",
+          "Every car we procure goes through our Pimpri-Chinchwad inspection bay for a 200-point mechanical, paint-depth, and OBD-II diagnostic check before it ever reaches our Baner, Wakad, Kothrud, Viman Nagar, or Hadapsar yards."
         ],
         "image": {
-          "src": "/images/placeholder-about.webp",
-          "alt": "Our team in the office",
+          "src": "/images/about-lot.webp",
+          "alt": "Clean indoor car inspection bay with diagnostic equipment",
           "width": 1200,
-          "height": 900
+          "height": 675
         }
       },
       "values": {
-        "eyebrow": "How we work",
-        "title": "What you can expect",
+        "copy": {
+          "eyebrow": "Our promise",
+          "title": "Three rules every listing follows",
+          "subtitle": "If a car fails any of these checks, we do not list it."
+        },
         "items": [
-          { "icon": "clock", "title": "On time", "description": "We confirm a time slot and keep it." },
-          { "icon": "shield-check", "title": "Honest pricing", "description": "Clear quotes before any work starts." },
-          { "icon": "smile", "title": "Friendly team", "description": "Trained, verified and polite staff." }
+          {
+            "icon": "shield-check",
+            "title": "Verified Odometer & Service Log",
+            "text": "Cross-checked against authorised service records and insurance claims. Zero meter-tampered stock."
+          },
+          {
+            "icon": "wrench",
+            "title": "Refurbished Before Display",
+            "text": "Worn tyres, weak batteries, and overdue fluids are replaced in our bay prior to delivery."
+          },
+          {
+            "icon": "scale",
+            "title": "Single Transparent Price",
+            "text": "Clear INR pricing with itemised RTO and insurance costs—no last-minute handling surprises."
+          }
         ]
-      },
-      "team": {
-        "eyebrow": "Team",
-        "title": "The people you will meet"
-      },
-      "stats": {
-        "title": "In numbers"
-      }
-    },
-    "services": {
-      "seo": {
-        "title": "Services",
-        "description": "Explore the services offered by Sample Business in Pune."
-      },
-      "header": {
-        "title": "Our services",
-        "subtitle": "Everything we offer, with clear pricing and no surprises."
-      },
-      "detail": {
-        "featuresTitle": "What is included",
-        "ctaTitle": "Interested in this service?",
-        "ctaSubtitle": "Call or WhatsApp us and we will help you book a convenient slot."
-      }
-    },
-    "gallery": {
-      "seo": {
-        "title": "Gallery",
-        "description": "Photos of our recent work and our workplace."
-      },
-      "header": {
-        "title": "Gallery",
-        "subtitle": "A look at our recent work."
-      }
-    },
-    "faq": {
-      "seo": {
-        "title": "Frequently asked questions",
-        "description": "Answers to common questions about our services, pricing and bookings."
-      },
-      "header": {
-        "title": "Frequently asked questions",
-        "subtitle": "Cannot find your answer? Call or WhatsApp us."
       }
     },
     "contact": {
       "seo": {
-        "title": "Contact us",
-        "description": "Call, WhatsApp, email or visit Sample Business in Pune."
+        "title": "Contact & Showroom Locations",
+        "description": "Book a test drive, request an exchange valuation, or visit our six Pune & PCMC car hubs."
       },
       "header": {
-        "title": "Contact us",
-        "subtitle": "We usually reply within an hour on working days."
+        "title": "Contact & Yard Visits",
+        "subtitle": "Schedule a test drive at any Pune hub or request a doorstep exchange valuation."
       },
-      "form": {
-        "title": "Send us a message",
-        "subtitle": "Share a few details and we will get back to you."
-      },
-      "info": {
-        "title": "Reach us directly"
-      },
-      "map": {
-        "title": "Find us"
-      }
+      "sections": ["contactMain", "map", "faq"],
+      "formTitle": "Send an enquiry or book a test drive",
+      "formSubtitle": "Select a vehicle if you already have one in mind, or tell us your budget and preferred hub.",
+      "detailsTitle": "Headquarters & Baner Hub",
+      "hoursLabel": "Showroom hours",
+      "addressLabel": "Address",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "socialsLabel": "Follow us"
     }
   },
   "ui": {
-    "skipToContent": "Skip to main content",
+    "skipToContent": "Skip to content",
     "home": "Home",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "close": "Close",
     "breadcrumb": "Breadcrumb",
-    "menuTitle": "Menu",
-    "toggleTheme": "Toggle dark mode",
-    "callNow": "Call now",
+    "menuTitle": "Navigation",
+    "toggleTheme": "Toggle colour theme",
+    "callNow": "Call Now",
     "whatsapp": "WhatsApp",
-    "whatsappAria": "Chat with us on WhatsApp",
-    "email": "Email us",
-    "getDirections": "Get directions",
+    "whatsappAria": "Chat on WhatsApp",
+    "email": "Email",
+    "getDirections": "Get Directions",
     "learnMore": "Learn more",
     "viewAll": "View all",
-    "backToServices": "All services",
+    "viewDetails": "View details",
     "sampleBadge": "Sample",
-    "externalLinkSuffix": "(opens in a new tab)",
-    "contactInfo": {
-      "phone": "Phone",
-      "email": "Email",
-      "address": "Address",
-      "hours": "Opening hours",
-      "closed": "Closed"
-    },
-    "days": {
-      "Mo": "Monday",
-      "Tu": "Tuesday",
-      "We": "Wednesday",
-      "Th": "Thursday",
-      "Fr": "Friday",
-      "Sa": "Saturday",
-      "Su": "Sunday"
-    },
-    "map": {
-      "load": "Show map",
-      "note": "The map is loaded from Google Maps only when you click.",
-      "iframeTitle": "Map showing our location"
-    },
-    "video": {
-      "play": "Play video"
+    "externalLinkSuffix": "(opens in new tab)",
+    "footerHeadingPrefix": "Footer:",
+    "notFound": {
+      "title": "Page not found",
+      "description": "That listing or page may have been sold or moved. Browse our current Pune inventory below.",
+      "backHome": "Back to Home"
     },
     "cookie": {
-      "message": "We use only essential cookies and local storage to run this site. Embedded maps and videos load only when you click them.",
-      "accept": "OK",
+      "message": "We use essential browser storage for your saved cars and comparison shortlist.",
+      "accept": "Got it",
       "decline": "Dismiss",
-      "policyLink": "Privacy policy"
+      "policyLink": "Privacy Policy"
+    },
+    "search": {
+      "keywordLabel": "Search make, model or feature",
+      "keywordPlaceholder": "e.g. SUV, Automatic, Diesel, EV...",
+      "areaLabel": "Pune Hub",
+      "allAreas": "All hubs",
+      "purposeLabel": "Fuel",
+      "allPurposes": "All fuels",
+      "budgetLabel": "Budget",
+      "allBudgets": "Any budget",
+      "submitLabel": "Search",
+      "quickAreasLabel": "Popular hubs:"
+    },
+    "filters": {
+      "filtersHeading": "Filter inventory",
+      "clearAll": "Clear filters",
+      "resultsCount": "Showing {count} of {total} cars",
+      "noResultsTitle": "No matching cars found",
+      "noResultsBody": "Try clearing one or two filters or expanding your budget range.",
+      "categoryLabel": "Body Type",
+      "allCategories": "All types",
+      "typeLabel": "Listing Type",
+      "allTypes": "All",
+      "savedOnlyLabel": "Saved",
+      "sortLabel": "Sort",
+      "sortOptions": [
+        { "id": "featured", "label": "Featured first" },
+        { "id": "price-asc", "label": "Price: Low to High" },
+        { "id": "price-desc", "label": "Price: High to Low" },
+        { "id": "newest", "label": "New arrivals" }
+      ],
+      "viewGrid": "Grid",
+      "viewList": "List",
+      "viewMap": "Map",
+      "budgetRanges": [
+        { "id": "under-7l", "label": "Under ₹7 Lakh", "min": 0, "max": 700000 },
+        { "id": "7l-10l", "label": "₹7 Lakh – ₹10 Lakh", "min": 700000, "max": 1000000 },
+        { "id": "10l-14l", "label": "₹10 Lakh – ₹14 Lakh", "min": 1000000, "max": 1400000 },
+        { "id": "above-14l", "label": "Above ₹14 Lakh", "min": 1400000, "max": null }
+      ]
+    },
+    "listing": {
+      "badges": {
+        "featured": "Featured",
+        "new": "New Arrival",
+        "available": "Inspected",
+        "sold": "Sold"
+      },
+      "saveLabel": "Save car",
+      "savedLabel": "Saved",
+      "compareLabel": "Compare",
+      "comparedLabel": "In compare",
+      "compareMaxNote": "You can compare up to 3 cars at once.",
+      "compareBarPrompt": "{count} car(s) selected for side-by-side comparison",
+      "compareBarAction": "Compare Now",
+      "shareWhatsApp": "Share on WhatsApp",
+      "shareMessageTemplate": "Check out {title} ({price}) at {area} — {business}: {url}",
+      "whatsappEnquiryTemplate": "Hi {business}, I am interested in {title} ({price}) at {area}. Is it available for a test drive?",
+      "specsHeading": "Key Specifications",
+      "highlightsHeading": "Inspection & Feature Highlights",
+      "itineraryHeading": "Day-wise Itinerary",
+      "mapHeading": "Hub Location",
+      "agentHeading": "Assigned Yard Advisor",
+      "similarHeading": "Similar Cars in Pune",
+      "galleryCounter": "{current} / {total}",
+      "lightboxOpen": "Open full-screen photo",
+      "lightboxPrev": "Previous photo",
+      "lightboxNext": "Next photo",
+      "dayLabel": "Day"
+    },
+    "emi": {
+      "heading": "Used Car EMI Calculator",
+      "subtitle": "Adjust down payment, bank interest rate, and tenure to estimate your monthly EMI in INR.",
+      "priceLabel": "Vehicle price",
+      "downPaymentLabel": "Down payment",
+      "rateLabel": "Interest rate (p.a.)",
+      "tenureLabel": "Loan tenure",
+      "yearsUnit": "Years",
+      "monthlyEmiLabel": "Estimated Monthly EMI",
+      "loanAmountLabel": "Loan principal",
+      "totalInterestLabel": "Total interest payable",
+      "disclaimer": "Indicative estimate only. Final sanction depends on credit profile and partner bank terms."
+    },
+    "compare": {
+      "emptyTitle": "No cars in your comparison list yet",
+      "emptyBody": "Tap the compare icon on any vehicle card in the inventory, or pick one below to start comparing.",
+      "browseLabel": "Browse Inventory",
+      "removeLabel": "Remove",
+      "clearAllLabel": "Clear All",
+      "addPrompt": "Add a car to compare",
+      "specFieldLabel": "Specification",
+      "priceFieldLabel": "Price",
+      "areaFieldLabel": "Pune Hub",
+      "purposeFieldLabel": "Type & Fuel",
+      "statusFieldLabel": "Status",
+      "viewListingLabel": "View Car",
+      "maxNote": "Compare up to 3 vehicles side by side."
+    },
+    "agents": {
+      "areasLabel": "Hubs",
+      "specialtiesLabel": "Specialties",
+      "licenseLabel": "Advisor ID",
+      "callLabel": "Call",
+      "whatsappLabel": "WhatsApp",
+      "listingsLabel": "View listings"
+    },
+    "map": {
+      "title": "Pune Hub & Inventory Map",
+      "loadLabel": "Load interactive Google Map",
+      "blockedLabel": "Interactive external map disabled in lite / reduced-motion mode.",
+      "openMapsLabel": "Open in Google Maps",
+      "selectedPinLabel": "Selected hub",
+      "pinLegend": "Tap any price pin to preview vehicle & hub",
+      "hubCountSuffix": "cars"
     },
     "form": {
-      "labels": {
-        "name": "Your name",
-        "phone": "Phone number",
-        "email": "Email",
-        "service": "Service",
-        "message": "How can we help?",
-        "consent": "I agree to be contacted about my enquiry and accept the privacy policy."
-      },
-      "placeholders": {
-        "name": "Full name",
-        "phone": "+91 98765 43210",
-        "email": "you@example.com",
-        "message": "Tell us a little about what you need"
-      },
-      "optional": "optional",
-      "selectService": "Not sure yet",
-      "submit": "Send message",
-      "submitting": "Sending…",
-      "successTitle": "Thank you!",
-      "successMessage": "Your message has been received. We will get back to you shortly.",
-      "errorMessage": "Something went wrong. Please try again, or call or WhatsApp us.",
+      "name": "Full name",
+      "namePlaceholder": "e.g. Rohan Kulkarni",
+      "phone": "Mobile number",
+      "phonePlaceholder": "+91 98220 XXXXX",
+      "email": "Email (optional)",
+      "emailPlaceholder": "you@example.com",
+      "listing": "Vehicle of interest (optional)",
+      "listingPlaceholder": "General enquiry / any car",
+      "visitType": "Enquiry type",
+      "visitTypeOptions": [
+        "Book a yard test drive",
+        "Request 200-pt inspection report",
+        "Car loan & EMI quote",
+        "Sell / exchange my current car"
+      ],
+      "message": "Message",
+      "messagePlaceholder": "Preferred date/time, hub, or questions about the car...",
+      "consent": "I agree to be contacted by phone or WhatsApp regarding this enquiry.",
+      "submit": "Send Enquiry",
+      "submitting": "Sending...",
+      "successTitle": "Enquiry received",
+      "successBody": "Our Pune hub advisor will call or WhatsApp you shortly to confirm your slot.",
+      "referenceLabel": "Reference ID",
+      "sendAnother": "Send another enquiry",
+      "errorNetwork": "Could not submit right now. Please call or WhatsApp us directly.",
       "errors": {
         "required": "This field is required.",
+        "tooShort": "Please enter a bit more detail.",
+        "tooLong": "This entry is too long.",
         "invalidEmail": "Please enter a valid email address.",
-        "invalidPhone": "Please enter a valid phone number.",
-        "tooShort": "This is too short.",
-        "tooLong": "This is too long.",
-        "consent": "Please accept to continue."
+        "invalidPhone": "Please enter a valid 10-digit phone number.",
+        "consent": "Please confirm you agree to be contacted."
       }
-    },
-    "footer": {
-      "contact": "Contact",
-      "legal": "Legal",
-      "followUs": "Follow us",
-      "gstin": "GSTIN"
-    },
-    "legal": {
-      "lastUpdated": "Last updated"
-    },
-    "notFound": {
-      "code": "404",
-      "title": "Page not found",
-      "message": "The page you are looking for does not exist or has moved.",
-      "cta": "Back to home"
     }
   }
 }

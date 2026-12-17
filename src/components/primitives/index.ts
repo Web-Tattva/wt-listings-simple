@@ -1,9 +1,9 @@
 /**
- * Layout primitives. Import UI building blocks from here, not from scattered paths:
+ * Layout primitives. Import server UI building blocks from here:
  *   import { Container, Section, Heading, Button } from "@/components/primitives";
  *
- * Client-only primitives (Modal, Drawer, Tabs, Accordion) are re-exported too;
- * they are "use client" modules, so importing them from server components is fine.
+ * Client-only primitives (Modal, Drawer, Tabs, Accordion) are NOT re-exported here so
+ * server components importing this barrel never pull Radix client bundles onto every page.
  */
 export { Container } from "./container";
 export { Section } from "./section";
@@ -12,8 +12,6 @@ export { Heading, SectionHeading } from "./heading";
 export { Icon, BrandIcon, type IconName, type BrandIconName } from "./icon";
 export { Image } from "./image";
 export { SmartLink, isExternalHref } from "./smart-link";
-export { Modal } from "./modal";
-export { Drawer } from "./drawer";
 
 export { Button, buttonVariants } from "@/components/ui/button";
 export { Badge, badgeVariants } from "@/components/ui/badge";
@@ -25,10 +23,3 @@ export {
   CardContent,
   CardFooter,
 } from "@/components/ui/card";
-export { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
-export {
-  Accordion,
-  AccordionItem,
-  AccordionTrigger,
-  AccordionContent,
-} from "@/components/ui/accordion";

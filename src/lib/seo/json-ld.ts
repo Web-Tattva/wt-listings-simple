@@ -1,4 +1,5 @@
-import type { Day, Faq, Service, Site } from "@/lib/schema";
+import type { Day, Faq, Listing, Site } from "@/lib/schema";
+import { listingPath } from "@/lib/routes";
 import { absoluteUrl } from "@/lib/site-utils";
 
 import { CATEGORY_SCHEMA_TYPES } from "./categories";
@@ -64,7 +65,7 @@ export function localBusinessJsonLd(site: Site, imageUrl: string): JsonLdObject 
       opens: h.opens,
       closes: h.closes,
     })),
-    sameAs: site.social.map((s) => s.url),
+    sameAs: Object.values(contact.socials).filter(Boolean),
   };
 }
 
@@ -93,15 +94,23 @@ export function breadcrumbJsonLd(site: Site, items: { name: string; path: string
   };
 }
 
-export function serviceJsonLd(site: Site, service: Service): JsonLdObject {
+export function listingJsonLd(site: Site, listing: Listing): JsonLdObject {
+  const url = absoluteUrl(site, listingPath(listing.slug));
   return {
     "@context": "https://schema.org",
-    "@type": "Service",
-    name: service.title,
-    description: service.summary,
-    url: absoluteUrl(site, `/services/${service.slug}`),
-    provider: { "@id": businessId(site) },
-    areaServed: { "@type": "City", name: site.contact.address.city },
+    "@type": "Product",
+    name: listing.title,
+    description: listing.summary,
+    image: listing.images.map((img) => new URL(img.src, `${site.url}/`).toString()),
+    url,
+    offers: {
+      "@type": "Offer",
+      price: listing.price,
+      priceCurrency: site.currency,
+      availability:
+        listing.status === "sold" ? "https://schema.org/SoldOut" : "https://schema.org/InStock",
+      url,
+    },
   };
 }
 

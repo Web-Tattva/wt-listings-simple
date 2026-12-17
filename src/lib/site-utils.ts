@@ -1,11 +1,8 @@
 /**
  * Pure helpers that derive links and display values from site.json data.
  * No data access here (that is src/lib/data.ts); these only transform values.
- * Server-side helpers: this module imports the schemas (zod). Client components
- * should import from ./paths instead.
  */
-import type { Day, Site, UiStrings } from "./schema";
-import { DAYS } from "./schema";
+import type { Site } from "./schema";
 import { fillTemplate } from "./template";
 
 /** "+91 98765 43210" -> "tel:+919876543210" */
@@ -17,10 +14,12 @@ export function mailtoHref(email: string): string {
   return `mailto:${email}`;
 }
 
-/** wa.me link with a prefilled message ({name} -> business name). */
-export function whatsappHref(site: Site): string {
-  const text = fillTemplate(site.contact.whatsappMessage, { name: site.business.name });
-  return `https://wa.me/${site.contact.whatsapp}?text=${encodeURIComponent(text)}`;
+/** wa.me link with a prefilled message. */
+export function whatsappHref(site: Site, customMessage?: string): string {
+  const digits = site.contact.whatsapp.replace(/[^\d]/g, "");
+  const text =
+    customMessage ?? `Hi ${site.business.name}, I would like to enquire about your listings.`;
+  return `https://wa.me/${digits}?text=${encodeURIComponent(text)}`;
 }
 
 /** Google Maps directions URL (opens the app on mobile). */
@@ -31,6 +30,7 @@ export function directionsHref(site: Site): string {
 
 /** Keyless Google Maps embed URL for the click-to-load map. */
 export function mapEmbedSrc(site: Site): string {
+  if (site.contact.mapEmbedUrl) return site.contact.mapEmbedUrl;
   const { lat, lng } = site.contact.geo;
   const q = encodeURIComponent(`${site.business.name}, ${site.contact.address.city}`);
   return `https://www.google.com/maps?q=${q}&ll=${lat},${lng}&z=16&output=embed`;
@@ -54,19 +54,3 @@ export function copyrightText(site: Site): string {
     name: site.business.name,
   });
 }
-
-export type HoursRow = { day: Day; label: string; value: string; closed: boolean };
-
-/** One row per weekday (Mon..Sun) for an opening-hours table. */
-export function hoursRows(site: Site, ui: UiStrings): HoursRow[] {
-  return DAYS.map((day) => {
-    const slots = site.contact.hours.filter((h) => h.days.includes(day));
-    return {
-      day,
-      label: ui.days[day],
-      value: slots.length ? slots.map((s) => `${s.opens} – ${s.closes}`).join(", ") : ui.contactInfo.closed,
-      closed: slots.length === 0,
-    };
-  });
-}
-

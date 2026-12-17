@@ -34,10 +34,15 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
 
   return (
     // suppressHydrationWarning: ThemeScript may add the "dark" class before React hydrates.
-    <html lang={site.locale} className={fontVariables} suppressHydrationWarning>
+    <html
+      lang={site.locale}
+      className={fontVariables}
+      data-lite={features.lite ? "" : undefined}
+      suppressHydrationWarning
+    >
       <head>
         <ThemeScript site={site} />
-        <style dangerouslySetInnerHTML={{ __html: tokensToCss() }} />
+        <style dangerouslySetInnerHTML={{ __html: tokensToCss(site.theme.colorPreset) }} />
         <noscript>
           <style>{"[data-reveal]{opacity:1!important;transform:none!important}"}</style>
         </noscript>

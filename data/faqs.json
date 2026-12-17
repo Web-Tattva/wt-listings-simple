@@ -1,7 +1,26 @@
 [
-  { "question": "Which areas do you serve?", "answer": "We serve all of Pune and nearby areas. Message us your location and we will confirm availability." },
-  { "question": "How do I book?", "answer": "Call us, send a WhatsApp message or use the contact form. We will confirm a time slot that suits you." },
-  { "question": "How much does it cost?", "answer": "Prices depend on the service. You always get a clear quote before any work starts, with no hidden charges." },
-  { "question": "Which payment methods do you accept?", "answer": "We accept UPI, cards, bank transfer and cash." },
-  { "question": "Can I reschedule?", "answer": "Yes. Let us know at least a few hours in advance and we will find a new slot." }
+  {
+    "question": "What does your 200-point inspection cover?",
+    "answer": "We inspect engine compression, transmission shift quality, suspension, brake pad thickness, chassis apron/pillar originality (via digital paint-depth gauge), flood/rust signs, tyres, battery health, and full OBD-II fault history."
+  },
+  {
+    "question": "How long does RC transfer take in Pune (MH-12 / MH-14)?",
+    "answer": "Standard Pune and Pimpri-Chinchwad RTO transfers typically complete in 10 to 18 working days. We handle Form 29/30, Vahan verification, and doorstep smart-card delivery."
+  },
+  {
+    "question": "Can I get a car loan on a used vehicle?",
+    "answer": "Yes. We partner with HDFC, ICICI, Axis, and SBI for up to 85% financing on eligible 2018+ vehicles, with tenures from 12 to 84 months. Use the EMI calculator on any vehicle page to estimate your monthly outflow."
+  },
+  {
+    "question": "Are odometer readings and service histories verified?",
+    "answer": "Every listed vehicle includes verified authorised-service-centre records and insurance claim history. We never list odometer-tampered, flood-damaged, or major structural-accident cars."
+  },
+  {
+    "question": "Do you accept my current car in exchange?",
+    "answer": "Yes, we offer a free 25-minute physical evaluation at any of our six Pune hubs and adjust the exchange value directly against your selected car's price."
+  },
+  {
+    "question": "Can I bring my own mechanic for a test drive?",
+    "answer": "Absolutely. You are welcome to bring your trusted mechanic or book a third-party inspection at our yard before paying the booking amount."
+  }
 ]

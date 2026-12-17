@@ -1,25 +1,25 @@
-import type { Metadata } from "next";
-
-import { Button, Container, Heading, SmartLink } from "@/components/primitives";
-import { getUi } from "@/lib/data";
-
-export async function generateMetadata(): Promise<Metadata> {
-  const ui = await getUi();
-  return { title: ui.notFound.title, robots: { index: false, follow: true } };
-}
+import { Button, Container, Section, SmartLink } from "@/components/primitives";
+import { getSite } from "@/lib/data";
 
 export default async function NotFound() {
-  const ui = await getUi();
+  const site = await getSite();
+  const { notFound: copy } = site.ui;
+
   return (
-    <Container size="narrow" className="flex flex-col items-center gap-5 py-section text-center">
-      <p className="font-heading text-6xl font-extrabold text-highlight">{ui.notFound.code}</p>
-      <Heading level={1} size="xl">
-        {ui.notFound.title}
-      </Heading>
-      <p className="text-lg text-muted-foreground">{ui.notFound.message}</p>
-      <Button asChild size="lg" className="h-12">
-        <SmartLink href="/">{ui.notFound.cta}</SmartLink>
-      </Button>
-    </Container>
+    <Section>
+      <Container className="flex flex-col items-center py-12 text-center">
+        <p className="text-sm font-semibold uppercase tracking-wider text-highlight">404</p>
+        <h1 className="mt-2 font-heading text-3xl font-bold sm:text-4xl">{copy.title}</h1>
+        <p className="mt-3 max-w-md text-sm text-muted-foreground sm:text-base">{copy.description}</p>
+        <div className="mt-6 flex flex-wrap justify-center gap-3">
+          <Button asChild size="lg" className="h-11">
+            <SmartLink href="/">{copy.backHome}</SmartLink>
+          </Button>
+          <Button asChild size="lg" variant="outline" className="h-11">
+            <SmartLink href="/listings/">{site.nav.cta.label}</SmartLink>
+          </Button>
+        </div>
+      </Container>
+    </Section>
   );
 }

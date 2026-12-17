@@ -1,52 +1,64 @@
-import Link from "next/link";
+import { ChevronRight } from "lucide-react";
+import { Fragment } from "react";
 
-import { Container, Heading } from "@/components/primitives";
+import { Container, SmartLink } from "@/components/primitives";
 
-type Crumb = { name: string; path: string };
+export type Crumb = {
+  label: string;
+  href?: string;
+};
 
 type PageHeaderProps = {
   title: string;
   subtitle?: string;
-  /** Breadcrumb trail including Home and the current page (last item is not linked). */
-  breadcrumbs?: Crumb[];
-  breadcrumbLabel?: string;
+  breadcrumbLabel: string;
+  homeLabel: string;
+  crumbs: Crumb[];
 };
 
-/** Top-of-page title block for inner pages. Renders the page's single <h1>. */
-export function PageHeader({ title, subtitle, breadcrumbs, breadcrumbLabel }: PageHeaderProps) {
+export function PageHeader({
+  title,
+  subtitle,
+  breadcrumbLabel,
+  homeLabel,
+  crumbs,
+}: PageHeaderProps) {
   return (
-    <div className="border-b bg-surface">
-      <Container className="py-section-sm">
-        {breadcrumbs && breadcrumbs.length > 1 ? (
-          <nav aria-label={breadcrumbLabel} className="mb-4 text-sm text-muted-foreground">
-            <ol className="flex flex-wrap items-center gap-1.5">
-              {breadcrumbs.map((crumb, i) => {
-                const last = i === breadcrumbs.length - 1;
-                return (
-                  <li key={crumb.path} className="flex items-center gap-1.5">
-                    {last ? (
-                      <span aria-current="page" className="text-foreground">
-                        {crumb.name}
-                      </span>
-                    ) : (
-                      <>
-                        <Link href={crumb.path} className="hover:text-foreground">
-                          {crumb.name}
-                        </Link>
-                        <span aria-hidden="true">/</span>
-                      </>
-                    )}
-                  </li>
-                );
-              })}
-            </ol>
-          </nav>
-        ) : null}
-        <Heading level={1} size="xl">
+    <section className="border-b bg-surface py-8 sm:py-10">
+      <Container className="space-y-3">
+        <nav aria-label={breadcrumbLabel}>
+          <ol className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
+            <li>
+              <SmartLink href="/" className="hover:text-foreground hover:underline">
+                {homeLabel}
+              </SmartLink>
+            </li>
+            {crumbs.map((crumb) => (
+              <Fragment key={crumb.label}>
+                <li aria-hidden="true">
+                  <ChevronRight className="size-3.5" />
+                </li>
+                <li>
+                  {crumb.href ? (
+                    <SmartLink href={crumb.href} className="hover:text-foreground hover:underline">
+                      {crumb.label}
+                    </SmartLink>
+                  ) : (
+                    <span className="font-medium text-foreground" aria-current="page">
+                      {crumb.label}
+                    </span>
+                  )}
+                </li>
+              </Fragment>
+            ))}
+          </ol>
+        </nav>
+
+        <h1 className="font-heading text-2xl font-bold tracking-tight sm:text-3xl lg:text-4xl">
           {title}
-        </Heading>
-        {subtitle ? <p className="mt-3 max-w-2xl text-lg text-muted-foreground">{subtitle}</p> : null}
+        </h1>
+        {subtitle ? <p className="max-w-2xl text-sm text-muted-foreground sm:text-base">{subtitle}</p> : null}
       </Container>
-    </div>
+    </section>
   );
 }

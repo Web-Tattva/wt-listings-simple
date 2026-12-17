@@ -91,6 +91,29 @@
   html:not(.lenis) {
     scroll-behavior: smooth;
   }
+
+  /*
+   * <Reveal>: CSS-only fade-up as an element scrolls into view (no JavaScript).
+   * Off in lite mode (html[data-lite]) and for prefers-reduced-motion.
+   */
+  @supports (animation-timeline: view()) {
+    html:not([data-lite]) [data-reveal] {
+      animation: wt-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+
+@keyframes wt-reveal {
+  from {
+    opacity: 0;
+    translate: 0 1rem;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

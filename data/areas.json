@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "baner",
+    "name": "Baner",
+    "zone": "West Pune",
+    "description": "Flagship indoor yard off Baner-Pashan Link Road with 35+ inspected SUVs, sedans, and EVs.",
+    "geo": { "lat": 18.559, "lng": 73.7868 },
+    "avgPriceLabel": "Avg. ₹9.4 Lakh",
+    "branchAddress": "Plot 14, Near Pancard Club Rd, Baner, Pune 411045"
+  },
+  {
+    "slug": "wakad",
+    "name": "Wakad",
+    "zone": "PCMC West",
+    "description": "Highway-facing lot near Bhumkar Chowk specialising in compact hatchbacks and automatic commuters.",
+    "geo": { "lat": 18.5987, "lng": 73.7606 },
+    "avgPriceLabel": "Avg. ₹6.8 Lakh",
+    "branchAddress": "Survey 82, Mumbai-Bangalore Hwy, Wakad, Pune 411057"
+  },
+  {
+    "slug": "kothrud",
+    "name": "Kothrud",
+    "zone": "Central-West",
+    "description": "Family-friendly showroom near Karve Statue with single-owner hatchbacks, CNG cars, and sedans.",
+    "geo": { "lat": 18.5074, "lng": 73.8077 },
+    "avgPriceLabel": "Avg. ₹6.2 Lakh",
+    "branchAddress": "Paud Road, Opposite Metro Pillar 48, Kothrud, Pune 411038"
+  },
+  {
+    "slug": "viman-nagar",
+    "name": "Viman Nagar",
+    "zone": "East Pune",
+    "description": "Executive pre-owned sedans, hybrid crossovers, and low-mileage automatic SUVs near Airport Road.",
+    "geo": { "lat": 18.5679, "lng": 73.9143 },
+    "avgPriceLabel": "Avg. ₹11.5 Lakh",
+    "branchAddress": "Datta Mandir Chowk, Viman Nagar, Pune 411014"
+  },
+  {
+    "slug": "hadapsar",
+    "name": "Hadapsar",
+    "zone": "South-East",
+    "description": "Value-focused stockyard near Magarpatta with 7-seater MPVs, diesel SUVs, and fleet-checked sedans.",
+    "geo": { "lat": 18.5089, "lng": 73.9259 },
+    "avgPriceLabel": "Avg. ₹8.1 Lakh",
+    "branchAddress": "Solapur Highway, Near Magarpatta Gate, Hadapsar, Pune 411028"
+  },
+  {
+    "slug": "pimpri-chinchwad",
+    "name": "Pimpri-Chinchwad",
+    "zone": "PCMC North",
+    "description": "Main refurbishment & 200-point inspection hub on Old Mumbai-Pune Highway with MH-14 stock.",
+    "geo": { "lat": 18.6298, "lng": 73.7997 },
+    "avgPriceLabel": "Avg. ₹7.5 Lakh",
+    "branchAddress": "Chinchwad Station Road, PCMC, Pune 411019"
+  }
+]

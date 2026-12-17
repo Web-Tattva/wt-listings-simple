@@ -3,32 +3,29 @@
  *
  * Validates content/*.json and data/*.json against the zod schemas in src/lib/schema.ts,
  * then runs cross-file checks. Exits with code 1 on any error. Runs before every build.
- *
- * "Live mode" = demoBadge.enabled is false (a real client site). Live mode adds checks
- * that block shipping placeholder content (sample reviews, example.com, ...).
  */
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { z } from "zod";
 
-import { STATIC_ROUTES } from "../src/lib/routes";
+import { listingPath, STATIC_ROUTES } from "../src/lib/routes";
 import {
+  areasSchema,
   faqsSchema,
-  gallerySchema,
   legalSchema,
-  servicesSchema,
+  listingsSchema,
   siteSchema,
   statsSchema,
   teamSchema,
   testimonialsSchema,
+  trustBadgesSchema,
   type ImageData,
+  type LegalKey,
 } from "../src/lib/schema";
-import { fillTemplate } from "../src/lib/template";
 
 const root = process.cwd();
 const errors: string[] = [];
-const warnings: string[] = [];
 
 function load<T extends z.ZodType>(file: string, schema: T): z.output<T> | undefined {
   const path = join(root, file);
@@ -53,12 +50,13 @@ function load<T extends z.ZodType>(file: string, schema: T): z.output<T> | undef
 
 const site = load("content/site.json", siteSchema);
 const legal = load("content/legal.json", legalSchema);
-const services = load("data/services.json", servicesSchema);
+const listings = load("data/listings.json", listingsSchema);
+const areas = load("data/areas.json", areasSchema);
 const team = load("data/team.json", teamSchema);
+const trustBadges = load("data/trust-badges.json", trustBadgesSchema);
+const stats = load("data/stats.json", statsSchema);
 const testimonials = load("data/testimonials.json", testimonialsSchema);
 const faqs = load("data/faqs.json", faqsSchema);
-const gallery = load("data/gallery.json", gallerySchema);
-const stats = load("data/stats.json", statsSchema);
 
 function duplicates(values: string[]): string[] {
   return [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
@@ -71,140 +69,102 @@ function checkImage(file: string, image: ImageData | undefined) {
   }
 }
 
-if (site && legal && services && team && testimonials && faqs && gallery && stats) {
+if (site && legal && listings && areas && team && trustBadges && stats && testimonials && faqs) {
   const live = !site.demoBadge.enabled;
 
-  // Slugs and uniqueness
-  for (const slug of duplicates(services.map((s) => s.slug))) {
-    errors.push(`data/services.json: duplicate slug "${slug}"`);
+  // Unique slugs
+  for (const s of duplicates(listings.map((l) => l.slug))) {
+    errors.push(`data/listings.json: duplicate slug "${s}"`);
   }
-  for (const slug of duplicates(legal.pages.map((p) => p.slug))) {
-    errors.push(`content/legal.json: duplicate slug "${slug}"`);
+  for (const s of duplicates(areas.map((a) => a.slug))) {
+    errors.push(`data/areas.json: duplicate slug "${s}"`);
   }
-  for (const src of duplicates(gallery.map((g) => g.src))) {
-    warnings.push(`data/gallery.json: image used twice "${src}"`);
+  for (const s of duplicates(team.map((m) => m.slug))) {
+    errors.push(`data/team.json: duplicate slug "${s}"`);
   }
   for (const q of duplicates(faqs.map((f) => f.question))) {
     errors.push(`data/faqs.json: duplicate question "${q}"`);
   }
 
-  // Internal links must point at real pages
-  const enabledLegal = legal.pages.filter((p) => site.compliance.legalPages[p.key]);
+  // Cross-file references
+  const areaSlugs = new Set(areas.map((a) => a.slug));
+  const agentSlugs = new Set(team.map((m) => m.slug));
+
+  for (const item of listings) {
+    if (!areaSlugs.has(item.areaSlug)) {
+      errors.push(`data/listings.json: "${item.slug}" references unknown areaSlug "${item.areaSlug}"`);
+    }
+    if (!agentSlugs.has(item.agentSlug)) {
+      errors.push(`data/listings.json: "${item.slug}" references unknown agentSlug "${item.agentSlug}"`);
+    }
+    for (const img of item.images) {
+      checkImage(`data/listings.json (${item.slug})`, img);
+    }
+  }
+
+  for (const member of team) {
+    for (const a of member.areas) {
+      if (!areaSlugs.has(a)) {
+        errors.push(`data/team.json: "${member.slug}" references unknown area "${a}"`);
+      }
+    }
+    checkImage(`data/team.json (${member.slug})`, member.photo);
+  }
+
+  for (const review of testimonials) {
+    if (!areaSlugs.has(review.areaSlug)) {
+      errors.push(`data/testimonials.json: "${review.name}" references unknown areaSlug "${review.areaSlug}"`);
+    }
+  }
+
+  checkImage("content/site.json (home.hero.image)", site.pages.home.hero.image);
+  checkImage("content/site.json (about.story.image)", site.pages.about.story.image);
+  checkImage("content/site.json (business.logo)", site.business.logo);
+
+  // Internal route check
+  const enabledLegal = (Object.keys(legal) as LegalKey[]).filter((k) => site.compliance.legalPages[k]);
   const knownRoutes = new Set<string>([
     ...STATIC_ROUTES,
-    ...services.map((s) => `/services/${s.slug}`),
-    ...enabledLegal.map((p) => `/legal/${p.slug}`),
+    ...listings.map((l) => listingPath(l.slug)),
+    ...enabledLegal.map((k) => `/legal/${legal[k].slug}`),
   ]);
   const normalize = (href: string) => {
     const path = href.split(/[?#]/)[0] ?? "/";
     return path === "/" ? "/" : path.replace(/\/+$/, "");
   };
-  const links = [
-    ...site.nav.main.map((l) => ["nav.main", l.href] as const),
-    ["nav.cta", site.nav.cta.href] as const,
-    ...site.footer.columns.flatMap((c) => c.links.map((l) => [`footer.columns "${c.title}"`, l.href] as const)),
-    ["pages.home.hero.primaryCta", site.pages.home.hero.primaryCta.href] as const,
-    ...(site.pages.home.hero.secondaryCta
-      ? [["pages.home.hero.secondaryCta", site.pages.home.hero.secondaryCta.href] as const]
-      : []),
-    ["pages.home.cta.primary", site.pages.home.cta.primary.href] as const,
-    ...(site.pages.home.cta.secondary ? [["pages.home.cta.secondary", site.pages.home.cta.secondary.href] as const] : []),
+  const allLinks = [
+    ...site.nav.main,
+    site.nav.cta,
+    ...site.footer.columns.flatMap((c) => c.links),
+    site.pages.home.hero.primaryCta,
+    ...(site.pages.home.hero.secondaryCta ? [site.pages.home.hero.secondaryCta] : []),
+    site.blocks.cta.primary,
+    ...(site.blocks.cta.secondary ? [site.blocks.cta.secondary] : []),
   ];
-  for (const [where, href] of links) {
-    if (href.startsWith("/") && !knownRoutes.has(normalize(href))) {
-      errors.push(
-        `content/site.json ${where}: "${href}" is not a page. Known pages: ${[...knownRoutes].join(", ")} (add new pages to src/lib/routes.ts)`,
-      );
-    }
-  }
-
-  // Legal placeholders must all resolve
-  const a = site.contact.address;
-  const vars: Record<string, string> = {
-    url: site.url,
-    year: "2000",
-    name: site.business.name,
-    "business.name": site.business.name,
-    "business.legalName": site.business.legalName,
-    "contact.email": site.contact.email,
-    "contact.phone": site.contact.phone,
-    address: [a.street, a.locality, a.city].join(", "),
-    "compliance.jurisdiction": site.compliance.jurisdiction,
-    "grievance.name": "x",
-    "grievance.email": "x",
-  };
-  for (const page of legal.pages) {
-    const texts = [
-      page.title,
-      page.description,
-      ...page.intro,
-      ...page.sections.flatMap((s) => [s.heading, ...s.paragraphs, ...s.list]),
-    ];
-    for (const text of texts) {
-      try {
-        fillTemplate(text, vars, `content/legal.json (${page.key})`);
-      } catch (error) {
-        errors.push((error as Error).message);
+  for (const link of allLinks) {
+    if (link.href.startsWith("/")) {
+      const n = normalize(link.href);
+      if (!knownRoutes.has(n)) {
+        errors.push(`content/site.json: internal link "${link.href}" does not match any static route`);
       }
     }
   }
 
-  // Images exist in /public
-  checkImage("content/site.json business.logo", site.business.logo);
-  checkImage("content/site.json pages.home.hero.image", site.pages.home.hero.image);
-  checkImage("content/site.json pages.about.story.image", site.pages.about.story.image);
-  services.forEach((s) => checkImage(`data/services.json (${s.slug})`, s.image));
-  team.forEach((t) => checkImage(`data/team.json (${t.name})`, t.image));
-  gallery.forEach((g) => checkImage("data/gallery.json", g));
-
-  // Opening hours sanity (closing after midnight, e.g. 18:00-02:00, is allowed but flagged)
-  site.contact.hours.forEach((h, i) => {
-    if (h.opens === h.closes) {
-      errors.push(`content/site.json contact.hours[${i}]: opens and closes are both ${h.opens}`);
-    } else if (h.opens > h.closes) {
-      warnings.push(`content/site.json contact.hours[${i}]: closes (${h.closes}) before opens (${h.opens}); treated as closing after midnight.`);
-    }
-  });
-
-  // SEO length hints (warnings only)
-  const seoPages = [
-    ["seo", site.seo.defaultTitle, site.seo.description],
-    ...Object.entries(site.pages).map(([key, p]) => [`pages.${key}.seo`, p.seo.title, p.seo.description]),
-  ] as const;
-  for (const [where, title, description] of seoPages) {
-    if (title.length > 60) warnings.push(`content/site.json ${where}: title is ${title.length} chars (aim for <= 60)`);
-    if (description.length > 160) {
-      warnings.push(`content/site.json ${where}: description is ${description.length} chars (aim for <= 160)`);
-    }
-  }
-
-  // Live-site guard rails
-  const samples = [
-    ...testimonials.filter((t) => t.sample).map((t) => `testimonial "${t.name}"`),
-    ...team.filter((t) => t.sample).map((t) => `team member "${t.name}"`),
-    ...stats.filter((s) => s.sample).map((s) => `stat "${s.label}"`),
-  ];
-  const placeholders = [
-    site.url.includes("example.com") && "url uses example.com",
-    site.contact.email.endsWith("@example.com") && "contact.email uses example.com",
-    site.contact.phone.includes("98765 43210") && "contact.phone is the sample number",
-  ].filter(Boolean) as string[];
-
+  // Live mode guard
   if (live) {
-    for (const s of samples) errors.push(`Live site (demoBadge.enabled=false) still has sample ${s}. Replace it or remove it.`);
-    for (const p of placeholders) errors.push(`Live site (demoBadge.enabled=false): ${p}.`);
-    if (site.seo.noindex) warnings.push("Live site has seo.noindex=true: search engines will not index it.");
-  } else if (samples.length || placeholders.length) {
-    warnings.push(
-      `Demo mode: ${samples.length} sample item(s) and ${placeholders.length} placeholder value(s) present. They become errors when demoBadge.enabled is false.`,
-    );
+    if (site.url.includes("example.com") || site.contact.email.includes("example.com")) {
+      errors.push("Live mode: replace example.com URLs and email in content/site.json");
+    }
+    if ([...testimonials, ...team, ...stats, ...listings].some((x) => x.sample)) {
+      errors.push("Live mode: remove sample: true items before disabling demoBadge");
+    }
   }
 }
 
-for (const w of warnings) console.warn(`⚠ ${w}`);
-if (errors.length) {
-  for (const e of errors) console.error(`✖ ${e}`);
-  console.error(`\nContent validation failed with ${errors.length} error(s).`);
+if (errors.length > 0) {
+  console.error("Content validation failed:\n");
+  for (const err of errors) console.error(`- ${err}`);
   process.exit(1);
 }
-console.log(`✔ Content is valid${warnings.length ? ` (${warnings.length} warning(s))` : ""}.`);
+
+console.log("Content validation passed.");

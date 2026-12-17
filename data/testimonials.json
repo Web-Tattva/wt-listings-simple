@@ -1,5 +1,26 @@
 [
-  { "name": "Priya S.", "location": "Kothrud", "quote": "On time, polite and the price was exactly what they quoted. Highly recommended.", "rating": 5, "sample": true },
-  { "name": "Amit K.", "location": "Baner", "quote": "Booked on WhatsApp in the morning and the job was done the same afternoon.", "rating": 5, "sample": true },
-  { "name": "Sneha R.", "location": "Viman Nagar", "quote": "Clear explanations and great follow-up. We have signed up for the annual plan.", "rating": 4, "sample": true }
+  {
+    "name": "Rohan Kulkarni",
+    "areaSlug": "baner",
+    "role": "Bought 2021 Compact SUV",
+    "rating": 5,
+    "text": "Showed me the exact paint-thickness readings and authorised service records before I even asked. MH-12 RC transfer arrived in 11 days.",
+    "sample": true
+  },
+  {
+    "name": "Sneha Deshpande",
+    "areaSlug": "kothrud",
+    "role": "Bought 2020 Automatic Hatchback",
+    "rating": 5,
+    "text": "Used the EMI calculator on the site to plan my down payment, test-drove at Kothrud the same evening, and took delivery on Saturday.",
+    "sample": true
+  },
+  {
+    "name": "Amitabh Joshi",
+    "areaSlug": "viman-nagar",
+    "role": "Sold & Upgraded to Sedan",
+    "rating": 5,
+    "text": "Fair exchange valuation for my old hatchback and zero pushy sales talk. Transparent breakdown of insurance and transfer charges.",
+    "sample": true
+  }
 ]
